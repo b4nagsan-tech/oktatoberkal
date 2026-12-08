@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{55977B29-B4D9-46F0-A7CA-3A0E249DADC6}|Oktatoberkalk\\Oktatoberkalk.csproj|c:\\users\\b4nagsan\\desktop\\oktatoberkal\\oktatoberkalk\\oktatoberkalk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55977B29-B4D9-46F0-A7CA-3A0E249DADC6}|Oktatoberkalk\\Oktatoberkalk.csproj|solutionrelative:oktatoberkalk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A591B05-1CF1-8CEB-EB8F-F1CC34315170}|Oktatoberkalk\\Oktatoberkalk.csproj|c:\\users\\b4nagsan\\desktop\\oktatoberkal\\oktatoberkalk\\oktatoberkalk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A591B05-1CF1-8CEB-EB8F-F1CC34315170}|Oktatoberkalk\\Oktatoberkalk.csproj|solutionrelative:oktatoberkalk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,8 +22,8 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Program.cs",
               "RelativeDocumentMoniker": "Oktatoberkalk\\Program.cs",
-              "ToolTip": "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Program.cs",
-              "RelativeToolTip": "Oktatoberkalk\\Program.cs",
+              "ToolTip": "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Program.cs*",
+              "RelativeToolTip": "Oktatoberkalk\\Program.cs*",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T08:21:16.403Z",
