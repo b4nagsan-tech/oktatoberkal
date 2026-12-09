@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\b4nagiza\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj": {}
+    "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj": {}
   },
   "projects": {
-    "C:\\Users\\b4nagiza\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj": {
+    "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\b4nagiza\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj",
+        "projectUniqueName": "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj",
         "projectName": "Oktatoberkalk",
-        "projectPath": "C:\\Users\\b4nagiza\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj",
-        "packagesPath": "C:\\Users\\b4nagiza\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\b4nagiza\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\obj\\",
+        "projectPath": "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Oktatoberkalk.csproj",
+        "packagesPath": "C:\\Users\\b4nagsan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\b4nagsan\\Desktop\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\b4nagiza\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\b4nagsan\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
