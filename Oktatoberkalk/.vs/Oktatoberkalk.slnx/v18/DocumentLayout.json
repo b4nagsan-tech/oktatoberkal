@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\M\u00E1rk\u00F3\\OneDrive\\Asztali g\u00E9p\\oktatoberkal\\Oktatoberkalk\\",
+  "WorkspaceRootPath": "C:\\Users\\M\u00E1rk\u00F3\\OneDrive\\Asztali g\u00E9p\\oktatoberkalsajat\\Oktatoberkalk\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A591B05-1CF1-8CEB-EB8F-F1CC34315170}|Oktatoberkalk\\Oktatoberkalk.csproj|c:\\users\\m\u00E1rk\u00F3\\onedrive\\asztali g\u00E9p\\oktatoberkal\\oktatoberkalk\\oktatoberkalk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A591B05-1CF1-8CEB-EB8F-F1CC34315170}|Oktatoberkalk\\Oktatoberkalk.csproj|c:\\users\\m\u00E1rk\u00F3\\onedrive\\asztali g\u00E9p\\oktatoberkalsajat\\oktatoberkalk\\oktatoberkalk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A591B05-1CF1-8CEB-EB8F-F1CC34315170}|Oktatoberkalk\\Oktatoberkalk.csproj|solutionrelative:oktatoberkalk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\M\u00E1rk\u00F3\\OneDrive\\Asztali g\u00E9p\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\M\u00E1rk\u00F3\\OneDrive\\Asztali g\u00E9p\\oktatoberkalsajat\\Oktatoberkalk\\Oktatoberkalk\\Program.cs",
               "RelativeDocumentMoniker": "Oktatoberkalk\\Program.cs",
-              "ToolTip": "C:\\Users\\M\u00E1rk\u00F3\\OneDrive\\Asztali g\u00E9p\\oktatoberkal\\Oktatoberkalk\\Oktatoberkalk\\Program.cs",
+              "ToolTip": "C:\\Users\\M\u00E1rk\u00F3\\OneDrive\\Asztali g\u00E9p\\oktatoberkalsajat\\Oktatoberkalk\\Oktatoberkalk\\Program.cs",
               "RelativeToolTip": "Oktatoberkalk\\Program.cs",
-              "ViewState": "AgIAAGIAAAAAAAAAAAAAAHoAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAvwOkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-08T08:21:16.403Z",
               "EditorCaption": "",

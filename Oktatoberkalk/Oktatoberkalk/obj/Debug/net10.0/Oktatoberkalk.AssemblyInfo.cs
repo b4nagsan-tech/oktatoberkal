@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Oktatoberkalk")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e657ebb75cbe070068b25e6a2aea3019386882d3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f9ed9abca9597fc7cbd83816c589661c730a1ee")]
 [assembly: System.Reflection.AssemblyProductAttribute("Oktatoberkalk")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Oktatoberkalk")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

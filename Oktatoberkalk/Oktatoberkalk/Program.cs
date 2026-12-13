@@ -1,5 +1,8 @@
 ﻿using ClosedXML.Excel;
 using Oktatoberkalk;
+using QuestPDF.Fluent;
+using QuestPDF.Helpers;
+using QuestPDF.Infrastructure;
 using System.Globalization;
 
 // --------------------------------------------------
@@ -108,31 +111,96 @@ List<string> idopontok(List<Tanora> sorOrai)
 }
 
 // --------------------------------------------------
-// Kiírás (PDF) - Sanyika annyival lógsz nekem hogy még ebben is segítek you better finish ts shit
-//
-// Kapott adatok:
-//   nev     - a tanár neve
-//   tanar   - kulcs: "osztály|tantárgy", érték: a sor órái
-//   fizetes - a fizetendő bruttó összeg
-//   mappa   - ide kell menteni a PDF-et
-//
-// Segítség:
-//   sor.Key.Split('|')[0] -> osztály, [1] -> tantárgy
-//   sor.Value.Count       -> a sor óraszáma
-//   idopontok(sor.Value)  -> az "Időpontja" oszlop sorai
-//   osszesOra(tanar)      -> "Összesen"
+// Kiírás (PDF) 
 
 void kiiras(string nev, Dictionary<string, List<Tanora>> tanar, int fizetes, string mappa)
 {
-    // Ideiglenes: konzolra ír, amíg nincs meg a PDF
-    Console.WriteLine($"\n{nev}");
-    foreach (KeyValuePair<string, List<Tanora>> sor in tanar)
+    Directory.CreateDirectory(mappa);
+
+    char[] invalidChars = Path.GetInvalidFileNameChars();
+    string fajlNev = string.Concat(nev.Select(c => invalidChars.Contains(c) ? '_' : c)).Trim();
+    if (string.IsNullOrWhiteSpace(fajlNev)) fajlNev = "tanar";
+    string pdfUtvonal = Path.Combine(mappa, $"{fajlNev}.pdf");
+
+    QuestPDF.Settings.License = LicenseType.Community;
+
+    IContainer fejlecCella(IContainer container) => container
+        .Background(Colors.Grey.Lighten3)
+        .BorderBottom(1)
+        .BorderColor(Colors.Grey.Lighten1)
+        .Padding(5);
+
+    IContainer adatCella(IContainer container) => container
+        .BorderBottom(0.5f)
+        .BorderColor(Colors.Grey.Lighten2)
+        .Padding(5)
+        .AlignTop();
+
+    Document.Create(document =>
     {
-        string[] resz = sor.Key.Split('|');
-        Console.WriteLine($"  {resz[0]} - {resz[1]}: {sor.Value.Count} óra");
-        foreach (string nap in idopontok(sor.Value)) Console.WriteLine($"      {nap}");
-    }
-    Console.WriteLine($"  Összesen: {osszesOra(tanar)} óra, fizetendő: {fizetes} Ft");
+        document.Page(page =>
+        {
+            page.Size(PageSizes.A4);
+            page.Margin(36);
+            page.DefaultTextStyle(style => style.FontSize(10));
+
+            page.Header().Column(header =>
+            {
+                header.Item().Text("Óradíj-elszámolás").FontSize(20).SemiBold();
+                header.Item().PaddingTop(4).Text(nev).FontSize(14);
+            });
+
+            page.Content().PaddingVertical(18).Column(content =>
+            {
+                content.Item().Table(table =>
+                {
+                    table.ColumnsDefinition(columns =>
+                    {
+                        columns.RelativeColumn(1.2f);
+                        columns.RelativeColumn(1.8f);
+                        columns.ConstantColumn(42);
+                        columns.RelativeColumn(2.4f);
+                    });
+
+                    table.Header(header =>
+                    {
+                        header.Cell().Element(fejlecCella).Text("Osztály").SemiBold();
+                        header.Cell().Element(fejlecCella).Text("Tantárgy").SemiBold();
+                        header.Cell().Element(fejlecCella).AlignRight().Text("Óra").SemiBold();
+                        header.Cell().Element(fejlecCella).Text("Időpontja").SemiBold();
+                    });
+
+                    foreach (KeyValuePair<string, List<Tanora>> sor in tanar)
+                    {
+                        string[] resz = sor.Key.Split('|', 2);
+                        if (resz.Length != 2)
+                        {
+                            throw new FormatException($"Érvénytelen tanári csoportkulcs: {sor.Key}");
+                        }
+
+                        table.Cell().Element(adatCella).Text(resz[0]);
+                        table.Cell().Element(adatCella).Text(resz[1]);
+                        table.Cell().Element(adatCella).AlignRight().Text(sor.Value.Count.ToString());
+                        table.Cell().Element(adatCella).Text(string.Join(Environment.NewLine, idopontok(sor.Value)));
+                    }
+                });
+
+                content.Item().PaddingTop(12).AlignRight().Text(text =>
+                {
+                    text.Span($"Összesen: {osszesOra(tanar)} óra");
+                    text.Span($"    Fizetendő: {fizetes.ToString("N0", new CultureInfo("hu-HU"))} Ft").SemiBold();
+                });
+            });
+
+            page.Footer().AlignCenter().Text(text =>
+            {
+                text.Span("Készült: ");
+                text.Span(DateTime.Now.ToString("yyyy.MM.dd", new CultureInfo("hu-HU")));
+            });
+        });
+    }).GeneratePdf(pdfUtvonal);
+
+    Console.WriteLine($"PDF elkészült: {pdfUtvonal}");
 }
 
 // --------------------------------------------------
@@ -149,7 +217,7 @@ void menu()
         Console.WriteLine($"({i + 1}) {Path.GetFileName(fajlnevek[i])}");
     }
 
-    Console.WriteLine("\nA válaszott fájl sorszáma: ");
+    Console.Write("\nA választott fájl sorszáma: ");
 
     if (int.TryParse(Console.ReadLine(), out int sorszam) && sorszam > 0 && sorszam <= fajlnevek.Length)
     {
@@ -163,7 +231,7 @@ void menu()
         DateTime elso = DateTime.Parse(tanorak[0].OraKezdete, new CultureInfo("hu-HU"));
         string mappa = kimenetiMappa(elso);
 
-        Console.WriteLine("Tanóradíj: ");
+        Console.Write("Tanóradíj: ");
         if (int.TryParse(Console.ReadLine(), out int tanoradij))
         {
             foreach (Dictionary<string, List<Tanora>> tanar in csoportositas(tanorak))
@@ -174,7 +242,7 @@ void menu()
         }
         else
         {
-            Console.WriteLine("Hiba! Kérem, adjon meg egy helyes tanóradíjat!");
+            Console.WriteLine("Hiba! Kérem, adjon meg egy helyes tanóradíjat! (A pénznemet nem kell megadni)");
             menu();
         }
     }
