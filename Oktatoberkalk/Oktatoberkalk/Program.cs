@@ -7,14 +7,14 @@ using System.Globalization;
 
 void fajlrendszer()
 {
-    if (!Directory.Exists("../../Excel")) Directory.CreateDirectory("../../Excel");
-    if (!Directory.Exists("../../Excel/Forras")) Directory.CreateDirectory("../../Excel/Forras");
-    if (!Directory.Exists("../../Excel/Tanarok")) Directory.CreateDirectory("../../Excel/Tanarok");
+    if (!Directory.Exists("../../../../../Excel")) Directory.CreateDirectory("../../../../../Excel");
+    if (!Directory.Exists("../../../../../Excel/Forras")) Directory.CreateDirectory("../../../../../Excel/Forras");
+    if (!Directory.Exists("../../../../../Excel/Tanarok")) Directory.CreateDirectory("../../../../../Excel/Tanarok");
 }
 
 string kimenetiMappa(DateTime datum)
 {
-    string ev = $"../../Excel/Tanarok/{datum.Year}";
+    string ev = $"../../../../../Excel/Tanarok/{datum.Year}";
     string honap = $"{ev}/{datum.Month:D2}";
 
     if (!Directory.Exists(ev)) Directory.CreateDirectory(ev);
@@ -28,7 +28,7 @@ string kimenetiMappa(DateTime datum)
 
 List<Tanora> beolvas(string forras)
 {
-    var forrasFajl = new XLWorkbook($"../../Excel/{forras}");
+    var forrasFajl = new XLWorkbook($"../../../../../Excel/{forras}");
     IXLWorksheet munkalap = forrasFajl.Worksheet(1);
     List<Tanora> tanorak = [];
 
@@ -142,7 +142,7 @@ void menu()
 {
     Console.WriteLine("==================================================\n               Oktatói Bérkalkulátor               \n==================================================\n\nElérhető fájlok: ");
 
-    string[] fajlnevek = Directory.GetFiles("../../Excel/Forras");
+    string[] fajlnevek = Directory.GetFiles("../../../../../Excel/Forras");
 
     for (int i = 0; i < fajlnevek.Length; i++)
     {

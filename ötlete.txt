@@ -1,4 +1,0 @@
-Megcsinálni azt hogy az EXCEL mappát nézzük
-Beolvasni az ott meglévő fájlokat és UI kiiratni őket h lehessen választani
-Bekérni az összeged (1óra/xpénz)
-ugyanaz a nev + megoldás hozzáadása

@@ -24,3 +24,29 @@ c:\Users\hegyi\Desktop\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.
 c:\Users\hegyi\Desktop\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.pdb
 c:\Users\hegyi\Desktop\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.genruntimeconfig.cache
 c:\Users\hegyi\Desktop\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\ref\Oktatoberkalk.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\Oktatoberkalk.exe
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\Oktatoberkalk.deps.json
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\Oktatoberkalk.runtimeconfig.json
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\Oktatoberkalk.runtimeconfig.dev.json
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\Oktatoberkalk.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\Oktatoberkalk.pdb
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\ClosedXML.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\ClosedXML.Parser.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\DocumentFormat.OpenXml.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\ExcelNumberFormat.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\RBush.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\SixLabors.Fonts.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\bin\Debug\net10.0\System.IO.Packaging.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.csproj.AssemblyReference.cache
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.AssemblyInfoInputs.cache
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.AssemblyInfo.cs
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.csproj.CoreCompileInputs.cache
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.sourcelink.json
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatobe.2C99FB58.Up2Date
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\refint\Oktatoberkalk.dll
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.pdb
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\Oktatoberkalk.genruntimeconfig.cache
+C:\Users\Márkó\OneDrive\Asztali gép\oktatoberkal\Oktatoberkalk\Oktatoberkalk\obj\Debug\net10.0\ref\Oktatoberkalk.dll
